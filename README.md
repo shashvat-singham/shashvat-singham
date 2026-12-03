@@ -15,6 +15,19 @@ IIT Kanpur · B.S. Physics · 3+ years · India, working remote
 
 ---
 
+## About me
+
+I'm an AI engineer and quant developer from **IIT Kanpur** (B.S. Physics) with 3+ years of building ML and trading systems that run in production:
+LLM agents and RAG pipelines, option pricing and execution tooling, and data pipelines that run unattended on cloud servers.
+I founded **Alephix Intelligence**, where I build and operate automated trading desks across crypto, Indian and global markets.
+
+I like taking research all the way to working software, and fixing the libraries I depend on along the way: my patches are merged in
+**JAX**, **pandera** and **qdrant-client**, with more in review at vLLM, Hugging Face and Optax.
+
+**Looking for:** remote roles in AI engineering, machine learning, or quant research and development.
+
+---
+
 ## Open source
 
 Merged upstream:
@@ -37,16 +50,56 @@ In review: [vLLM](https://github.com/vllm-project/vllm/pull/52541), [Hugging Fac
 
 ## Featured projects
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**Agentic-AI**](https://github.com/shashvat-singham/Agentic-AI) | Multi-agent LLM system for autonomous, tool-using workflows | Python · LangChain |
-| [**LangGraph Agentic AI**](https://github.com/shashvat-singham/Langgraph_Agentic_AI) | Graph-structured agent orchestration with LangGraph | Python · LangGraph |
-| [**NNRepair (CSE-Research)**](https://github.com/shashvat-singham/CSE-Research) | Constraint-based repair of neural-network classifiers via fault localization + solving | Python |
-| [**Neural Style Transfer**](https://github.com/shashvat-singham/neural-style-transfer) | CNN-based artistic style transfer, from research notebook to deployable app | TensorFlow · Python |
-| [**MBTI Personality Prediction**](https://github.com/shashvat-singham/myers-briggs-personality-prediction) | NLP model classifying writing into 16 MBTI types | Python · NLP |
-| [**Tweet Emotion Recognition**](https://github.com/shashvat-singham/tweet-response) | RNN multi-class classifier over 6 emotions | TensorFlow · Python |
-| [**ISRO Moon Mapping**](https://github.com/shashvat-singham/Inter-IIT-ISRO) | Super-resolution mapping for Chandrayaan-2 imagery (Inter-IIT Tech Meet) | Python · Computer Vision |
-| [**Blockchain Aadhaar Voting**](https://github.com/shashvat-singham/Blockchain-Aadhar-voting) | Decentralized voting system | React · Solidity |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://inter-iit-isro-site.vercel.app"><img src="https://raw.githubusercontent.com/shashvat-singham/Inter-IIT-ISRO/main/docs/demo/demo.gif" width="100%" alt="ISRO Moon Mapping demo"></a>
+<h3>ISRO Moon Mapping</h3>
+<b>Bronze medal, Inter IIT Tech Meet 11.0.</b> Attention-guided super-resolution of Chandrayaan-2 TMC imagery up to 16× (28.26 dB PSNR at 4×), stitched into 6400² lunar-atlas tiles.<br>
+<sub>PyTorch · U-Net + spatial attention · conditional GAN · computer vision</sub><br>
+<a href="https://inter-iit-isro-site.vercel.app"><b>Live</b></a> · <a href="https://github.com/shashvat-singham/Inter-IIT-ISRO"><b>Code</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://nnrepair.streamlit.app"><img src="https://raw.githubusercontent.com/shashvat-singham/CSE-Research/main/docs/demo/demo.gif" width="100%" alt="NNRepair demo"></a>
+<h3>NNRepair</h3>
+Repairs a trained neural network without retraining: fault localisation picks a layer, Z3 solves for the weight deltas, and per-label experts are combined. 184 experiment runs, browsable live.<br>
+<sub>Python · Z3 SMT solver · TensorFlow · Streamlit</sub><br>
+<a href="https://nnrepair.streamlit.app"><b>Live</b></a> · <a href="https://github.com/shashvat-singham/CSE-Research"><b>Code</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://shashvat-mbti.vercel.app"><img src="https://raw.githubusercontent.com/shashvat-singham/myers-briggs-personality-prediction/main/docs/demo/demo.gif" width="100%" alt="MBTI Personality Prediction demo"></a>
+<h3>MBTI Personality Prediction</h3>
+Predicts a Myers–Briggs type from how someone writes, one classifier per axis, served from a Flask API to a Next.js test-and-results app.<br>
+<sub>scikit-learn · NLP · Flask · Next.js · Firebase</sub><br>
+<a href="https://shashvat-mbti.vercel.app"><b>Live</b></a> · <a href="https://github.com/shashvat-singham/myers-briggs-personality-prediction"><b>Code</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://tweet-response.vercel.app"><img src="https://raw.githubusercontent.com/shashvat-singham/tweet-response/main/docs/demo/demo.gif" width="100%" alt="Tweet Emotion Recognition demo"></a>
+<h3>Tweet Emotion Recognition</h3>
+A 176k-parameter bidirectional LSTM that reads a tweet and names one of six emotions, with the architecture, training curves and error analysis on the page.<br>
+<sub>TensorFlow / Keras · PyTorch port · RNN · NLP</sub><br>
+<a href="https://tweet-response.vercel.app"><b>Live</b></a> · <a href="https://github.com/shashvat-singham/tweet-response"><b>Code</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/shashvat-singham/neural-style-transfer"><img src="https://raw.githubusercontent.com/shashvat-singham/neural-style-transfer/main/docs/demo/demo.gif" width="100%" alt="PixelMix · Neural Style Transfer demo"></a>
+<h3>PixelMix · Neural Style Transfer</h3>
+Paints any photo in the style of a reference artwork: VGG-19 features, Gram-matrix style loss and content loss optimised directly on the image.<br>
+<sub>TensorFlow · VGG-19 · Streamlit</sub><br>
+<a href="https://github.com/shashvat-singham/neural-style-transfer"><b>Code</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://blockchain-aadhar-voting.vercel.app"><img src="https://raw.githubusercontent.com/shashvat-singham/Blockchain-Aadhar-voting/main/docs/demo/demo.gif" width="100%" alt="Blockchain Aadhaar Voting demo"></a>
+<h3>Blockchain Aadhaar Voting</h3>
+Voting that needs no crypto wallet: Aadhaar + OTP identity, a gasless relayer, and one tamper-proof ballot per voter in a Solidity contract.<br>
+<sub>Solidity · Hardhat · ethers.js · Node</sub><br>
+<a href="https://blockchain-aadhar-voting.vercel.app"><b>Live</b></a> · <a href="https://github.com/shashvat-singham/Blockchain-Aadhar-voting"><b>Code</b></a>
+</td>
+</tr>
+</table>
 
 ---
 
