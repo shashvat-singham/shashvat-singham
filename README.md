@@ -35,62 +35,18 @@ In review: [vLLM](https://github.com/vllm-project/vllm/pull/52541), [Hugging Fac
 
 ---
 
-## Selected work
+## Featured projects
 
-Every project below is live: open it and use it.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[RepoMind](https://github.com/shashvat-singham/repomind)** · [live](https://repomind-teal.vercel.app)<br>
-Ask a GitHub repo anything; answers cite the exact file and line. Hybrid RAG (pgvector + BM25 + RRF), AST-aware chunking, an agentic tool loop, an MCP server and a CI-gated retrieval eval.
-
-<a href="https://github.com/shashvat-singham/repomind"><img src="https://raw.githubusercontent.com/shashvat-singham/repomind/main/docs/demo/demo.gif" width="100%" alt="RepoMind answering a question about a codebase"></a>
-
-</td>
-<td width="50%" valign="top">
-
-**[Stat Arb Lab](https://github.com/shashvat-singham/statarb-lab)** · [live](https://statarb-lab.vercel.app)<br>
-Pairs trading that counts its own search: Engle–Granger on residual critical values, a causal Kalman hedge ratio, walk-forward testing and a deflated Sharpe ratio.
-
-<a href="https://github.com/shashvat-singham/statarb-lab"><img src="https://raw.githubusercontent.com/shashvat-singham/statarb-lab/main/docs/demo/demo.gif" width="100%" alt="Stat Arb Lab walk-forward study"></a>
-
-</td>
-</tr>
-</table>
-
-**Quant and market microstructure**
-
-| | |
-| --- | --- |
-| [Vol Desk](https://vol-surface-xi.vercel.app) | Live Deribit option board inverted to implied vol, SVI fitted per expiry and audited for butterfly, calendar and wing arbitrage |
-| [Execution Desk](https://orderbook-lab.vercel.app) | Price-time matching engine with O(1) cancel, Almgren–Chriss optimal execution and slippage simulation |
-| [Batch Auction](https://github.com/shashvat-singham/batch-auction) | Uniform-price on-chain batch auction that verifies its clearing price in O(log n) with a Fenwick tree |
-| [GasPilot](https://github.com/shashvat-singham/gas-lab) | Eight beliefs about EVM gas, measured in an in-browser EVM instead of quoted |
-| [Onchain Lens](https://onchain-lens.vercel.app) | Uniswap v3 pool state, liquidity-range simulation and real swap quotes read straight off the chain |
-
-**AI and LLM systems**
-
-| | |
-| --- | --- |
-| [Tokenizer Lab](https://github.com/shashvat-singham/tokenizer-lab) | Exact token counts across model families, cost per request, and byte-level BPE trained live in the browser |
-| [Vector Index Lab](https://github.com/shashvat-singham/vector-index-lab) | Tunes pgvector's HNSW parameters against measured recall before the index reaches production |
-| [Needle](https://needle-search.vercel.app) | Private semantic search over your own files, embedded and indexed entirely in the browser |
-| [Tweet Emotion](https://github.com/shashvat-singham/tweet-response) | A 176k-parameter bidirectional LSTM that classifies tweets into six emotions, with a [live demo](https://tweet-response.vercel.app) |
-
-**Security**
-
-| | |
-| --- | --- |
-| [Contract X-Ray](https://contract-xray.vercel.app) | Reads a deployed contract's bytecode: dangerous opcodes, proxy and EIP-7702 detection, verified-source checks |
-| [Perimeter](https://perimeter-pi.vercel.app) | Passive attack-surface scan: subdomains from Certificate Transparency, dangling DNS, email-spoofing exposure |
-| [Decipher](https://github.com/shashvat-singham/Decipher) | Cryptanalysis workbench that breaks classical ciphers in the browser |
-
-**Research**
-
-- [ISRO Moon Mapping](https://inter-iit-isro-site.vercel.app) — attention-guided super-resolution of Chandrayaan-2 imagery, up to 16×. Bronze medal, Inter IIT Tech Meet 11.0.
-- [NNRepair](https://github.com/shashvat-singham/CSE-Research) — constraint-based repair of neural-network classifiers through fault localisation.
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Agentic-AI**](https://github.com/shashvat-singham/Agentic-AI) | Multi-agent LLM system for autonomous, tool-using workflows | Python · LangChain |
+| [**LangGraph Agentic AI**](https://github.com/shashvat-singham/Langgraph_Agentic_AI) | Graph-structured agent orchestration with LangGraph | Python · LangGraph |
+| [**NNRepair (CSE-Research)**](https://github.com/shashvat-singham/CSE-Research) | Constraint-based repair of neural-network classifiers via fault localization + solving | Python |
+| [**Neural Style Transfer**](https://github.com/shashvat-singham/neural-style-transfer) | CNN-based artistic style transfer, from research notebook to deployable app | TensorFlow · Python |
+| [**MBTI Personality Prediction**](https://github.com/shashvat-singham/myers-briggs-personality-prediction) | NLP model classifying writing into 16 MBTI types | Python · NLP |
+| [**Tweet Emotion Recognition**](https://github.com/shashvat-singham/tweet-response) | RNN multi-class classifier over 6 emotions | TensorFlow · Python |
+| [**ISRO Moon Mapping**](https://github.com/shashvat-singham/Inter-IIT-ISRO) | Super-resolution mapping for Chandrayaan-2 imagery (Inter-IIT Tech Meet) | Python · Computer Vision |
+| [**Blockchain Aadhaar Voting**](https://github.com/shashvat-singham/Blockchain-Aadhar-voting) | Decentralized voting system | React · Solidity |
 
 ---
 
