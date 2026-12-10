@@ -5,7 +5,7 @@
 **AI engineer and quant developer.** I build trading systems, LLM agents and data tooling that run in production,<br>
 and I fix the libraries they run on.
 
-IIT Kanpur · B.S. Physics · 3+ years · India, working remote
+IIT Kanpur · Specialization in Computer Science & Engineering Physics · 4+ years · India, working remote
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-shashvat--singham.vercel.app-111?style=for-the-badge)](https://shashvat-singham.vercel.app)
 &nbsp;
