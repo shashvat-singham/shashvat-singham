@@ -2,7 +2,7 @@
 
 # Shashvat Singham
 
-**AI engineer and quant developer.** I build trading systems, LLM agents and data tooling that run in production,<br>
+**Senior Forward Deployed AI Engineer.** I take GenAI, agentic and RAG systems from a customer's whiteboard to production,<br>
 and I fix the libraries they run on.
 
 IIT Kanpur · Specialization in Computer Science & Engineering Physics · 4+ years · India, working remote
@@ -17,14 +17,25 @@ IIT Kanpur · Specialization in Computer Science & Engineering Physics · 4+ yea
 
 ## About me
 
-I'm an AI engineer and quant developer from **IIT Kanpur** (B.S. Physics) with 3+ years of building ML and trading systems that run in production:
-LLM agents and RAG pipelines, option pricing and execution tooling, and data pipelines that run unattended on cloud servers.
-I founded **Alephix Intelligence**, where I build and operate automated trading desks across crypto, Indian and global markets.
+I'm a forward deployed AI engineer from **IIT Kanpur** (B.S. Physics) with 4+ years of building AI systems that run in production.
+I work next to the customer: find the workflow that is costing money, prototype on their own data, ship it
+(React frontends to Databricks pipelines, on AWS and Azure) and stay until it holds up.
+I also founded **Alephix Intelligence**, where I build and operate automated trading desks across crypto, Indian and global markets.
 
 I like taking research all the way to working software, and fixing the libraries I depend on along the way: my patches are merged in
 **JAX**, **pandera** and **qdrant-client**, with more in review at vLLM, Hugging Face and Optax.
 
-**Looking for:** remote roles in AI engineering, machine learning, or quant research and development.
+**Looking for:** remote roles in forward deployed and applied AI engineering, machine learning, or quant research and development.
+
+---
+
+## Experience
+
+| Role | Where | What I shipped |
+| --- | --- | --- |
+| **Senior Forward Deployed AI Engineer** | SaxeCap · Apr 2026 – present | Full-stack GenAI, agentic and RAG platforms for PE portfolio companies in healthcare and financial services, working directly with C-suite stakeholders. VytlOne Analytics and Maintenance Hub are in production. |
+| **AI Research Engineer** | EXL · May 2024 – Apr 2026 | An agentic bot for video segmentation, summarisation and structured extraction (LLMs, OCR, multimodal embeddings; accuracy up 40%), LangChain/LangGraph agents, NLP pipelines on SageMaker and Azure Kubernetes, and an MCP server for tool-augmented automation. |
+| **Intern, then Software Engineer** | DeepInsights · May 2023 – Apr 2024 | A Zoom meeting bot on the Meeting SDK that captures raw audio and video and syncs it to S3 from a Django backend, behind a secured sign-in flow. |
 
 ---
 
