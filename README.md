@@ -35,6 +35,7 @@ I like taking research all the way to working software, and fixing the libraries
 | --- | --- | --- |
 | **Senior Forward Deployed AI Engineer** | SaxeCap · Apr 2026 – present | Full-stack GenAI, agentic and RAG platforms for PE portfolio companies in healthcare and financial services, working directly with C-suite stakeholders. VytlOne Analytics and Maintenance Hub are in production. |
 | **AI Research Engineer** | EXL · May 2024 – Apr 2026 | An agentic bot for video segmentation, summarisation and structured extraction (LLMs, OCR, multimodal embeddings; accuracy up 40%), LangChain/LangGraph agents, NLP pipelines on SageMaker and Azure Kubernetes, and an MCP server for tool-augmented automation. |
+| **Machine Learning Engineer** | Anthropic · Oct 2025 – Jan 2026 · Remote | Fine-tuning and post-training work on Claude Opus 4.6: data curation, supervised fine-tuning, evaluation pipelines, systematic error analysis and scalable evaluation tooling for model quality and reliability. |
 | **Intern, then Software Engineer** | DeepInsights · May 2023 – Apr 2024 | A Zoom meeting bot on the Meeting SDK that captures raw audio and video and syncs it to S3 from a Django backend, behind a secured sign-in flow. |
 
 ---
