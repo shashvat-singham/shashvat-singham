@@ -5,7 +5,7 @@
 **Senior Forward Deployed AI Engineer.** I take GenAI, agentic and RAG systems from a customer's whiteboard to production,<br>
 and I fix the libraries they run on.
 
-IIT Kanpur · Specialization in Computer Science & Engineering Physics · 4+ years · India, working remote
+IIT Kanpur alumnus · Specialization in Computer Science & Engineering and Physics · 4+ years · India, working remote
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-shashvat--singham.vercel.app-111?style=for-the-badge)](https://shashvat-singham.vercel.app)
 &nbsp;
@@ -17,7 +17,7 @@ IIT Kanpur · Specialization in Computer Science & Engineering Physics · 4+ yea
 
 ## About me
 
-I'm a forward deployed AI engineer from **IIT Kanpur** (B.S. Physics) with 4+ years of building AI systems that run in production.
+I'm a forward deployed AI engineer and **IIT Kanpur** graduate, specialising in Computer Science & Engineering and Physics, with 4+ years of building AI systems that run in production.
 I work next to the customer: find the workflow that is costing money, prototype on their own data, ship it
 (React frontends to Databricks pipelines, on AWS and Azure) and stay until it holds up.
 I also founded **Alephix Intelligence**, where I build and operate automated trading desks across crypto, Indian and global markets.
